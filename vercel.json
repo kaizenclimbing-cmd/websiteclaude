@@ -1,5 +1,7 @@
 {
   "rewrites": [
+    { "source": "/summer-session-guide.html", "destination": "/summer-session-guide.html" },
+    { "source": "/summer-thankyou.html", "destination": "/summer-thankyou.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
