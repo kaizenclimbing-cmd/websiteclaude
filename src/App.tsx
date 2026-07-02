@@ -27,6 +27,8 @@ import PaymentSuccess from "./pages/consultation/PaymentSuccess";
 import SixWeekPlan from "./pages/SixWeekPlan";
 import SixWeekSignup from "./pages/SixWeekSignup";
 import FingerGuideSlideUp from "./components/FingerGuideSlideUp";
+import SummerSessionGuide from "./pages/SummerSessionGuide";
+import SummerThankYou from "./pages/SummerThankYou";
 
 const queryClient = new QueryClient();
 
@@ -83,6 +85,10 @@ const App = () => (
               </ProtectedRoute>
             }
           />
+
+          {/* Summer launch pages */}
+          <Route path="/summer-session-guide" element={<SummerSessionGuide />} />
+          <Route path="/summer-thankyou" element={<SummerThankYou />} />
 
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
