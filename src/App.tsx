@@ -29,6 +29,7 @@ import SixWeekSignup from "./pages/SixWeekSignup";
 import FingerGuideSlideUp from "./components/FingerGuideSlideUp";
 import SummerSessionGuide from "./pages/SummerSessionGuide";
 import SummerThankYou from "./pages/SummerThankYou";
+import Gifts from "./pages/Gifts";
 
 const queryClient = new QueryClient();
 
@@ -89,6 +90,9 @@ const App = () => (
           {/* Summer launch pages */}
           <Route path="/summer-session-guide" element={<SummerSessionGuide />} />
           <Route path="/summer-thankyou" element={<SummerThankYou />} />
+
+          {/* Christmas gifts */}
+          <Route path="/gifts" element={withNav(<Gifts />)} />
 
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
